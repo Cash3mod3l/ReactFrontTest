@@ -1,0 +1,11 @@
+.empty {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	min-height: 120px;
+	text-align: center;
+	color: #666;
+	font-size: 4rem;
+	user-select: none;
+}
